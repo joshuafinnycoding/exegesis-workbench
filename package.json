@@ -1,0 +1,35 @@
+{
+  "name": "exegesis-workbench",
+  "version": "1.0.0",
+  "description": "Local-first Hermeneutics Bible Study Web App with OIA, Discourse Arcing, Interlinear/Strong's, Personal Book Library (PDF/EPUB), and Ollama RAG",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,amber \"node --no-warnings --watch server/index.js\" \"vite\"",
+    "server": "node --no-warnings server/index.js",
+    "build": "vite build",
+    "start": "NODE_ENV=production node --no-warnings server/index.js",
+    "seed": "node --no-warnings server/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.89.0",
+    "mammoth": "^1.13.1",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.2"
+  }
+}

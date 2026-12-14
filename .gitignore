@@ -1,0 +1,15 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local SQLite database & user-uploaded books / Bibles / lexicons
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+*.log
